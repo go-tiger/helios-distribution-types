@@ -4,6 +4,7 @@ export enum Type {
     ForgeHosted = 'ForgeHosted',
     Forge = 'Forge',
     Fabric = 'Fabric',
+    NeoForge = 'NeoForge',
     LiteLoader = 'LiteLoader',
     ForgeMod = 'ForgeMod',
     FabricMod = 'FabricMod',
@@ -39,6 +40,10 @@ export const TypeMetadata: {[property: string]: TypeMetadata} = {
     },
     Fabric: {
         id: Type.Fabric,
+        defaultExtension: 'jar'
+    },
+    NeoForge: {
+        id: Type.NeoForge,
         defaultExtension: 'jar'
     },
     LiteLoader: {
